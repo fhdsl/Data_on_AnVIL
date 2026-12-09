@@ -47,14 +47,32 @@ The file details are displayed as a pop-up. You can click the Download button to
 ottrpal::include_slide("https://docs.google.com/presentation/d/1lSUfsg_oja-Iqq5pTFD1VOuR32GLUq2l-sCBYNO3OTg/edit?slide=id.h72b2dbcf88b75f65_0_37#slide=id.h72b2dbcf88b75f65_0_37")
 ```
 
+If you are comfortable with the command line, you can also find the code to download each file using a terminal in the file details pop-up. Note that downloading it this way will still have an associated egress fee.
+
+```{r, echo=FALSE, fig.alt='The commands for downloading the file using a terminal window can also be found in the pop-up.'}
+ottrpal::include_slide("https://docs.google.com/presentation/d/1lSUfsg_oja-Iqq5pTFD1VOuR32GLUq2l-sCBYNO3OTg/edit?slide=id.h759876f7829f737b_0_1#slide=id.h759876f7829f737b_0_1")
+```
+
 ## Downloading from the Google bucket
 
-```{r, echo=FALSE, fig.alt=''}
-ottrpal::include_slide("https://docs.google.com/presentation/d/1H5onDH7cBLK2m7fCcJ6ZodAAQ3wtJO8tNc2rwptrTPM/edit#slide=id.gf5fa6f264a_0_15")
+We can also download files from the Google bucket where the data is stored. This can be accessed in two ways: first, from the Files tab; and second, from the file details popup.
+
+Click on the folder icon on the right-hand side of the page to access the Files tab.
+
+```{r, echo=FALSE, fig.alt='You can find the Files tab in any AnVIL workspace by clicking on the folder icon on the right-hand menu.'}
+ottrpal::include_slide("https://docs.google.com/presentation/d/1lSUfsg_oja-Iqq5pTFD1VOuR32GLUq2l-sCBYNO3OTg/edit?slide=id.h72b2dbcf88b75f65_0_0#slide=id.h72b2dbcf88b75f65_0_0")
 ```
 
-## Downloading using the command line
+On the left side of the page, there is a link that says “Open bucket in browser” that will take you to the Google bucket associated with this workspace. 
 
-```{r, echo=FALSE, fig.alt=''}
-ottrpal::include_slide("https://docs.google.com/presentation/d/1H5onDH7cBLK2m7fCcJ6ZodAAQ3wtJO8tNc2rwptrTPM/edit#slide=id.gf5fa6f264a_0_15")
+```{r, echo=FALSE, fig.alt='On the left side of the page, there is a link that says “Open bucket in browser” that will take you to the Google bucket associated with this workspace.'}
+ottrpal::include_slide("https://docs.google.com/presentation/d/1lSUfsg_oja-Iqq5pTFD1VOuR32GLUq2l-sCBYNO3OTg/edit?slide=id.h72b2dbcf88b75f65_0_10#slide=id.h72b2dbcf88b75f65_0_10")
 ```
+
+The Google bucket opens in a new tab. Each file saved within this bucket will be listed in a table. From the table, you can download the individual files by clicking the download icon on each row. Note that downloading it this way will still have an associated egress fee.
+
+```{r, echo=FALSE, fig.alt='The Google bucket opens in a new tab. Each sample can be downloaded by clicking the download icon associated with it.'}
+ottrpal::include_slide("https://docs.google.com/presentation/d/1lSUfsg_oja-Iqq5pTFD1VOuR32GLUq2l-sCBYNO3OTg/edit?slide=id.h72b2dbcf88b75f65_0_19#slide=id.h72b2dbcf88b75f65_0_19")
+```
+
+
