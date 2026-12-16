@@ -6,7 +6,9 @@ knitr::opts_chunk$set(out.width = "100%")
 
 # Linking Your NIH Account {#linking-nih-account}
 
-Many researchers are interested in accessing controlled data that is indexed or stored on AnVIL, like data from dbGaP or GTEx. Before you can do this, you must make sure that you have applied for and been granted permission to access the data. Once you have been approved to use the data, there are two main steps for accessing controlled data through AnVIL:
+Many researchers are interested in accessing controlled data that is indexed or stored on AnVIL. This might include data from consortia like [the Genotype-Tissue Expression (GTEx) project](https://gtexportal.org/home/), [the GREGoR Consortium (Genomics Research to Elucidate the Genetics of Rare diseases)](https://gregorconsortium.org/data), or [the Human Pangenome Reference Consortium](https://humanpangenome.org/), to name a few. You might also want to transfer controlled data from the [database of Genotypes and Phenotypes (dbGaP)](https://dbgap.ncbi.nlm.nih.gov/home/) to AnVIL.
+
+Before you can do this, you must make sure that you have applied for and been granted permission to access the data. In some cases, this is a simple email request to the data managers, but in most cases, you will have to apply and be approved to use the data. For the latter pathway, there are two main steps for accessing controlled data through AnVIL:
 
 1. Link your NIH account to your AnVIL (Terra) account. 
 
@@ -45,7 +47,9 @@ To link your NIH account to your AnVIL profile, go to [anvil.terra.bio/#profile]
 ottrpal::include_slide("https://docs.google.com/presentation/d/1lSUfsg_oja-Iqq5pTFD1VOuR32GLUq2l-sCBYNO3OTg/edit?slide=id.g3e6e33dc82b_0_0#slide=id.g3e6e33dc82b_0_0")
 ```
 
-Next, look for the tab labeled "External Identities". Click "log in to RAS" under the NIH Researcher Auth Service (RAS) section.
+Next, look for the tab labeled "External Identities". Click "Log In To RAS" under the NIH Researcher Auth Service (RAS) section.
+
+> Linking with RAS will allow Terra to automatically determine if you can access controlled datasets hosted in Terra based on your valid passport visas or your valid dbGaP applications via eRA Commons. Terra currently supports RAS authentication for AnVIL. Visit [AnVIL Portal](https://anvilproject.org/) to see what datasets are available.
 
 ```{r, echo=FALSE, fig.alt="Under the External Identities tab, choose the box that says 'Log in to RAS' under the NIH Researcher Auth Service (RAS) section."}
 ottrpal::include_slide("https://docs.google.com/presentation/d/1lSUfsg_oja-Iqq5pTFD1VOuR32GLUq2l-sCBYNO3OTg/edit?slide=id.g3e6e33dc82b_0_5#slide=id.g3e6e33dc82b_0_5")
@@ -57,7 +61,6 @@ This will take you to the NIH webpage in a new tab. Log in, and then navigate ba
 ottrpal::include_slide("https://docs.google.com/presentation/d/1lSUfsg_oja-Iqq5pTFD1VOuR32GLUq2l-sCBYNO3OTg/edit?slide=id.g3e6e33dc82b_0_9#slide=id.g3e6e33dc82b_0_9")
 ```
 
-> Linking with RAS will allow Terra to automatically determine if you can access controlled datasets hosted in Terra based on your valid passport visas or your valid dbGaP applications via eRA Commons. Terra currently supports RAS authentication for AnVIL. 
 
 ::: {.notice}
 You are required to renew the link between your RAS account and your AnVIL profile every 30 days to ensure continued access to controlled data.
@@ -70,6 +73,6 @@ Information on how to request access to dbGaP can be found [here](https://grants
 
 You can follow this step-by-step tutorial by the National Library of Medicine on how to apply for access to controlled access data through dbGaP [here](https://www.youtube.com/watch?v=-3tUBeKbP5c).
 
-The National Library of Medicine has created a video on how to [assign downloaders for dbGaP data](https://www.youtube.com/watch?v=Yem3OH26kX4). This is especially helpful if you have a student working with dbGaP data.
+The National Library of Medicine has created a video on how to [assign downloaders for dbGaP data](https://www.youtube.com/watch?v=Yem3OH26kX4). This is especially helpful if you have a student working with data managed through dbGaP.
 
 Read more about the NIH's Office of Data Science Strategy [Researcher Auth Service Initiative](https://datascience.nih.gov/researcher-auth-service-initiative). 

@@ -7,7 +7,7 @@ knitr::opts_chunk$set(out.width = "100%")
 
 # From a Workspace {#downloading-workspace}
 
-AnVIL Workspaces have multiple ways for you to download your data. 
+AnVIL workspaces have multiple ways for you to download your data. 
 
 For this example, we are using a workspace that has fasta files saved in the workspace bucket. These fasta files contain bacterial sequences that include antibiotic resistance genes
 
@@ -35,13 +35,13 @@ In any AnVIL workspace, the Files tab can easily be reached by clicking on the f
 ottrpal::include_slide("https://docs.google.com/presentation/d/1lSUfsg_oja-Iqq5pTFD1VOuR32GLUq2l-sCBYNO3OTg/edit?slide=id.h72b2dbcf88b75f65_0_0#slide=id.h72b2dbcf88b75f65_0_0")
 ```
 
-In the Files tab, you will see the data associated with the workspace. For this particular workspace, three .fna files are saved in a directory called Submissions. Clicking on the name of a file allows you to see additional details.
+In the Files tab, you will see the data associated with the workspace. For this particular workspace, three .fna files are saved in the top-level directory. Clicking on the name of a file allows you to see additional details.
 
 ```{r, echo=FALSE, fig.alt='Clicking on the name of the data file allows you to see additional details about the file.'}
 ottrpal::include_slide("https://docs.google.com/presentation/d/1lSUfsg_oja-Iqq5pTFD1VOuR32GLUq2l-sCBYNO3OTg/edit?slide=id.h72b2dbcf88b75f65_0_30#slide=id.h72b2dbcf88b75f65_0_30")
 ```
 
-The file details are displayed as a pop-up. You can click the Download button to directly download the file onto your desktop. This button will have an estimated egress cost for downloading the file. In the example shown, downloading the file will cost less than $0.01 and is automatically charged to the billing project associated with the workspace.
+The file details are displayed as a pop-up. You can click the "Download For .." button to directly download the file onto your computer. This button will have an estimated egress cost for downloading the file. In the example shown, downloading the file will cost less than $0.01 and is automatically charged to the billing project associated with the workspace.
 
 ```{r, echo=FALSE, fig.alt='From the File Details popup, you can click the Download button to download the file onto your desktop. This button will have an estimated egress cost for downloading the file.'}
 ottrpal::include_slide("https://docs.google.com/presentation/d/1lSUfsg_oja-Iqq5pTFD1VOuR32GLUq2l-sCBYNO3OTg/edit?slide=id.h72b2dbcf88b75f65_0_37#slide=id.h72b2dbcf88b75f65_0_37")
