@@ -28,20 +28,26 @@ These vignettes cover the following topics:
 **Bringing your own data to AnVIL** <br>
 Do you have data stored elsewhere that you need to add to an AnVIL workspace? These vignettes can help you get started.
 
-* [Uploading data from a high performance computing cluster](https://hutchdatascience.org/Data_on_AnVIL/uploading-hpc.html#uploading-hpc)
-* [Uploading data from your local computer](https://hutchdatascience.org/Data_on_AnVIL/uploading-local-computer.html#uploading-local-computer)
-* [Uploading data from the cloud](https://hutchdatascience.org/Data_on_AnVIL/uploading-cloud.html#uploading-cloud)
+* [Uploading data from a high performance computing cluster](#uploading-hpc)
+* [Uploading data from your local computer](#uploading-local-computer)
+* [Uploading data from the cloud](#uploading-cloud)
 
 
 **Getting data from external data repositories** <br>
 Are you working with data that you need to retrieve from a non-AnVIL data repository? These vignettes provide details on how to bring that data into an AnVIL workspace.
 
-* [Importing data from SRA](https://hutchdatascience.org/Data_on_AnVIL/importing-sra.html#importing-sra)
-* [Importing data from GEO](https://hutchdatascience.org/Data_on_AnVIL/importing-sra.html#importing-geo)
+* [Importing data from SRA](#importing-sra)
+* [Importing data from GEO](#importing-geo)
 
 **Accessing controlled access data** <br>
-Do you have dataset permissions you want to leverage in AnVIL? These vignettes cover how to find and retrieve controlled access datasets.
+Do you have dataset permissions you want to leverage in AnVIL? These vignettes cover how to link your NIH account to your AnVIL account.
 
-* [Accessing controlled access data through dbGaP](https://hutchdatascience.org/Data_on_AnVIL/accessing-dbgap.html#accessing-dbgap)
-* Accessing controlled access data using DUOS (_Coming Soon!_)
+* [Linking Your NIH Account](#linking-nih-account)
 
+**Moving data off AnVIL** <br>
+Are you trying to move data that has been stored on AnVIL to another location? These vignettes show ways to download data from the platform.
+
+* [Downloading via Data Explorer](#downloading-data-explorer)
+* [Downloading from a Workspace](#downloading-workspace)
+
+For general information on how data is stored and managed on AnVIL, as well as how to find data that have been deposited in AnVIL, we encourage you to check out the [Data](https://jhudatascience.org/AnVIL_Book_Getting_Started/data.html#data) chapter in the Getting Started on AnVIL guide.

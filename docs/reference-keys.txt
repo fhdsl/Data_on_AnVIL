@@ -44,8 +44,14 @@ step-three-retrieve-geo-project-using-geoquery-package
 step-four-push-data-into-a-google-bucket-using-anvilgcp-package
 summary-4
 additional-resources-4
-accessing-dbgap
+linking-nih-account
 link-nih-account-to-your-anvil-profile
-access-data-through-an-anvil-workspace
 additional-resources-5
+downloading-workspace
+downloading-from-the-files-tab
+downloading-from-the-google-bucket
+downloading-data-explorer
+downloading-dataset-metadata
+downloading-multiple-data-files-using-curl
+downloading-individual-data-files
 references

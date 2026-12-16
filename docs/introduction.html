@@ -215,16 +215,27 @@ code span.wa { color: #8f5902; font-weight: bold; font-style: italic; } /* Warni
 <li class="chapter" data-level="7.6" data-path="importing-geo.html"><a href="importing-geo.html#additional-resources-4"><i class="fa fa-check"></i><b>7.6</b> Additional Resources</a></li>
 </ul></li>
 <li class="part"><span><b>Accessing Controlled Data</b></span></li>
-<li class="chapter" data-level="8" data-path="accessing-dbgap.html"><a href="accessing-dbgap.html"><i class="fa fa-check"></i><b>8</b> Through dbGaP</a>
+<li class="chapter" data-level="8" data-path="linking-nih-account.html"><a href="linking-nih-account.html"><i class="fa fa-check"></i><b>8</b> Linking Your NIH Account</a>
 <ul>
-<li class="chapter" data-level="8.1" data-path="accessing-dbgap.html"><a href="accessing-dbgap.html#link-nih-account-to-your-anvil-profile"><i class="fa fa-check"></i><b>8.1</b> Link NIH Account to your AnVIL profile</a></li>
-<li class="chapter" data-level="8.2" data-path="accessing-dbgap.html"><a href="accessing-dbgap.html#access-data-through-an-anvil-workspace"><i class="fa fa-check"></i><b>8.2</b> Access data through an AnVIL workspace</a></li>
-<li class="chapter" data-level="8.3" data-path="accessing-dbgap.html"><a href="accessing-dbgap.html#additional-resources-5"><i class="fa fa-check"></i><b>8.3</b> Additional Resources</a></li>
+<li class="chapter" data-level="8.1" data-path="linking-nih-account.html"><a href="linking-nih-account.html#link-nih-account-to-your-anvil-profile"><i class="fa fa-check"></i><b>8.1</b> Link NIH Account to your AnVIL profile</a></li>
+<li class="chapter" data-level="8.2" data-path="linking-nih-account.html"><a href="linking-nih-account.html#additional-resources-5"><i class="fa fa-check"></i><b>8.2</b> Additional Resources</a></li>
+</ul></li>
+<li class="part"><span><b>Moving Data Off AnVIL</b></span></li>
+<li class="chapter" data-level="9" data-path="downloading-workspace.html"><a href="downloading-workspace.html"><i class="fa fa-check"></i><b>9</b> From a Workspace</a>
+<ul>
+<li class="chapter" data-level="9.1" data-path="downloading-workspace.html"><a href="downloading-workspace.html#downloading-from-the-files-tab"><i class="fa fa-check"></i><b>9.1</b> Downloading from the Files tab</a></li>
+<li class="chapter" data-level="9.2" data-path="downloading-workspace.html"><a href="downloading-workspace.html#downloading-from-the-google-bucket"><i class="fa fa-check"></i><b>9.2</b> Downloading from the Google bucket</a></li>
+</ul></li>
+<li class="chapter" data-level="10" data-path="downloading-data-explorer.html"><a href="downloading-data-explorer.html"><i class="fa fa-check"></i><b>10</b> From the Data Explorer</a>
+<ul>
+<li class="chapter" data-level="10.1" data-path="downloading-data-explorer.html"><a href="downloading-data-explorer.html#downloading-dataset-metadata"><i class="fa fa-check"></i><b>10.1</b> Downloading dataset metadata</a></li>
+<li class="chapter" data-level="10.2" data-path="downloading-data-explorer.html"><a href="downloading-data-explorer.html#downloading-multiple-data-files-using-curl"><i class="fa fa-check"></i><b>10.2</b> Downloading multiple data files using <code>curl</code></a></li>
+<li class="chapter" data-level="10.3" data-path="downloading-data-explorer.html"><a href="downloading-data-explorer.html#downloading-individual-data-files"><i class="fa fa-check"></i><b>10.3</b> Downloading individual data files</a></li>
 </ul></li>
 <li class="part"><span><b>Appendix</b></span></li>
 <li class="chapter" data-level="" data-path="give-us-feedback.html"><a href="give-us-feedback.html"><i class="fa fa-check"></i>Give us Feedback</a></li>
 <li class="chapter" data-level="" data-path="about-the-authors.html"><a href="about-the-authors.html"><i class="fa fa-check"></i>About the Authors</a></li>
-<li class="chapter" data-level="9" data-path="references.html"><a href="references.html"><i class="fa fa-check"></i><b>9</b> References</a></li>
+<li class="chapter" data-level="11" data-path="references.html"><a href="references.html"><i class="fa fa-check"></i><b>11</b> References</a></li>
 <li class="divider"></li>
 <p style="text-align:center;"> <a href="https://github.com/jhudsl/OTTR_Template" target="blank" > This content was published with</a> <a href="https://bookdown.org/" target="blank"> bookdown by: </a> </p>
 <p style="text-align:center;"> <a href="https://hutchdatascience.org/"> The Fred Hutch Data Science Lab </a></p>
@@ -282,22 +293,28 @@ code span.wa { color: #8f5902; font-weight: bold; font-style: italic; } /* Warni
 <p><strong>Bringing your own data to AnVIL</strong> <br>
 Do you have data stored elsewhere that you need to add to an AnVIL workspace? These vignettes can help you get started.</p>
 <ul>
-<li><a href="https://hutchdatascience.org/Data_on_AnVIL/uploading-hpc.html#uploading-hpc">Uploading data from a high performance computing cluster</a></li>
-<li><a href="https://hutchdatascience.org/Data_on_AnVIL/uploading-local-computer.html#uploading-local-computer">Uploading data from your local computer</a></li>
-<li><a href="https://hutchdatascience.org/Data_on_AnVIL/uploading-cloud.html#uploading-cloud">Uploading data from the cloud</a></li>
+<li><a href="uploading-hpc.html#uploading-hpc">Uploading data from a high performance computing cluster</a></li>
+<li><a href="uploading-local-computer.html#uploading-local-computer">Uploading data from your local computer</a></li>
+<li><a href="uploading-cloud.html#uploading-cloud">Uploading data from the cloud</a></li>
 </ul>
 <p><strong>Getting data from external data repositories</strong> <br>
 Are you working with data that you need to retrieve from a non-AnVIL data repository? These vignettes provide details on how to bring that data into an AnVIL workspace.</p>
 <ul>
-<li><a href="https://hutchdatascience.org/Data_on_AnVIL/importing-sra.html#importing-sra">Importing data from SRA</a></li>
-<li><a href="https://hutchdatascience.org/Data_on_AnVIL/importing-sra.html#importing-geo">Importing data from GEO</a></li>
+<li><a href="importing-sra.html#importing-sra">Importing data from SRA</a></li>
+<li><a href="importing-geo.html#importing-geo">Importing data from GEO</a></li>
 </ul>
 <p><strong>Accessing controlled access data</strong> <br>
-Do you have dataset permissions you want to leverage in AnVIL? These vignettes cover how to find and retrieve controlled access datasets.</p>
+Do you have dataset permissions you want to leverage in AnVIL? These vignettes cover how to link your NIH account to your AnVIL account.</p>
 <ul>
-<li><a href="https://hutchdatascience.org/Data_on_AnVIL/accessing-dbgap.html#accessing-dbgap">Accessing controlled access data through dbGaP</a></li>
-<li>Accessing controlled access data using DUOS (<em>Coming Soon!</em>)</li>
+<li><a href="linking-nih-account.html#linking-nih-account">Linking Your NIH Account</a></li>
 </ul>
+<p><strong>Moving data off AnVIL</strong> <br>
+Are you trying to move data that has been stored on AnVIL to another location? These vignettes show ways to download data from the platform.</p>
+<ul>
+<li><a href="downloading-data-explorer.html#downloading-data-explorer">Downloading via Data Explorer</a></li>
+<li><a href="downloading-workspace.html#downloading-workspace">Downloading from a Workspace</a></li>
+</ul>
+<p>For general information on how data is stored and managed on AnVIL, as well as how to find data that have been deposited in AnVIL, we encourage you to check out the <a href="https://jhudatascience.org/AnVIL_Book_Getting_Started/data.html#data">Data</a> chapter in the Getting Started on AnVIL guide.</p>
 
 </div>
 </div>
