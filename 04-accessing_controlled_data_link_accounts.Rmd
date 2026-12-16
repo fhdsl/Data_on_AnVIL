@@ -6,7 +6,9 @@ knitr::opts_chunk$set(out.width = "100%")
 
 # Linking Your NIH Account {#linking-nih-account}
 
-Many researchers are interested in accessing controlled data that is indexed or stored on AnVIL, like data from dbGaP or GTEx. Before you can do this, you must make sure that you have applied for and been granted permission to access the data. Once you have been approved to use the data, there are two main steps for accessing controlled data through AnVIL:
+Many researchers are interested in accessing controlled data that is indexed or stored on AnVIL. This might include data from consortia like [the Genotype-Tissue Expression (GTEx) project](https://gtexportal.org/home/), [the GREGoR Consortium (Genomics Research to Elucidate the Genetics of Rare diseases)](https://gregorconsortium.org/data), or [the Human Pangenome Reference Consortium](https://humanpangenome.org/), to name a few. You might also want to transfer controlled data from the [database of Genotypes and Phenotypes (dbGaP)](https://dbgap.ncbi.nlm.nih.gov/home/) to AnVIL.
+
+Before you can do this, you must make sure that you have applied for and been granted permission to access the data. In some cases, this is a simple email request to the data managers, but in most cases, you will have to apply and be approved to use the data. For the latter pathway, there are two main steps for accessing controlled data through AnVIL:
 
 1. Link your NIH account to your AnVIL (Terra) account. 
 
