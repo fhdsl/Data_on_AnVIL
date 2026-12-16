@@ -36,6 +36,7 @@ et
 fasta
 fastq
 FASTQs
+fna
 gcloud
 GDSCN
 GenBank
@@ -44,6 +45,7 @@ github
 Glimma
 glimmaMDS
 Gmail
+GREGoR
 GTEx
 Himes
 HPC
@@ -66,8 +68,10 @@ Onboarding
 OTTR
 ottrpal
 Pangamiban
+Pangenome
 parallelize
 PHB
+Phenotypes
 plotMDS
 precompiled
 premade
