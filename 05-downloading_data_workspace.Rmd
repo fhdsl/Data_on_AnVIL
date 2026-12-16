@@ -35,7 +35,7 @@ In any AnVIL workspace, the Files tab can easily be reached by clicking on the f
 ottrpal::include_slide("https://docs.google.com/presentation/d/1lSUfsg_oja-Iqq5pTFD1VOuR32GLUq2l-sCBYNO3OTg/edit?slide=id.h72b2dbcf88b75f65_0_0#slide=id.h72b2dbcf88b75f65_0_0")
 ```
 
-In the Files tab, you will see the data associated with the workspace. For this particular workspace, three .fna files are saved in a directory called Submissions. Clicking on the name of a file allows you to see additional details.
+In the Files tab, you will see the data associated with the workspace. For this particular workspace, three .fna files are saved in the top-level directory. Clicking on the name of a file allows you to see additional details.
 
 ```{r, echo=FALSE, fig.alt='Clicking on the name of the data file allows you to see additional details about the file.'}
 ottrpal::include_slide("https://docs.google.com/presentation/d/1lSUfsg_oja-Iqq5pTFD1VOuR32GLUq2l-sCBYNO3OTg/edit?slide=id.h72b2dbcf88b75f65_0_30#slide=id.h72b2dbcf88b75f65_0_30")
