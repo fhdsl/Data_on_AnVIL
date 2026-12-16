@@ -4,17 +4,15 @@ ottrpal::set_knitr_image_path()
 knitr::opts_chunk$set(out.width = "100%")
 ```
 
-# Linking Your NIH Account (#linking-nih-account)
+# Linking Your NIH Account {#linking-nih-account}
 
-
-There are two main steps for accessing controlled data through dbGaP:
+Many researchers are interested in accessing controlled data that is indexed or stored on AnVIL, like data from dbGaP or GTEx. Before you can do this, you must make sure that you have applied for and been granted permission to access the data. Once you have been approved to use the data, there are two main steps for accessing controlled data through AnVIL:
 
 1. Link your NIH account to your AnVIL (Terra) account. 
 
 1. Bring data into your workspace.
 
-This vignette covers step one.
-
+This vignette covers step one. For information on finding data that have been deposited in AnVIL, we encourage you to check out the [Data](https://jhudatascience.org/AnVIL_Book_Getting_Started/data.html#data) chapter in the Getting Started on AnVIL guide. 
 
 ::: {.notice}
 _Genetics_
