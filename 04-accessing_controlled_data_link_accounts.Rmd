@@ -47,7 +47,9 @@ To link your NIH account to your AnVIL profile, go to [anvil.terra.bio/#profile]
 ottrpal::include_slide("https://docs.google.com/presentation/d/1lSUfsg_oja-Iqq5pTFD1VOuR32GLUq2l-sCBYNO3OTg/edit?slide=id.g3e6e33dc82b_0_0#slide=id.g3e6e33dc82b_0_0")
 ```
 
-Next, look for the tab labeled "External Identities". Click "log in to RAS" under the NIH Researcher Auth Service (RAS) section.
+Next, look for the tab labeled "External Identities". Click "Log In To RAS" under the NIH Researcher Auth Service (RAS) section.
+
+> Linking with RAS will allow Terra to automatically determine if you can access controlled datasets hosted in Terra based on your valid passport visas or your valid dbGaP applications via eRA Commons. Terra currently supports RAS authentication for AnVIL. Visit [AnVIL Portal](https://anvilproject.org/) to see what datasets are available.
 
 ```{r, echo=FALSE, fig.alt="Under the External Identities tab, choose the box that says 'Log in to RAS' under the NIH Researcher Auth Service (RAS) section."}
 ottrpal::include_slide("https://docs.google.com/presentation/d/1lSUfsg_oja-Iqq5pTFD1VOuR32GLUq2l-sCBYNO3OTg/edit?slide=id.g3e6e33dc82b_0_5#slide=id.g3e6e33dc82b_0_5")
