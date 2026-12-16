@@ -61,7 +61,6 @@ This will take you to the NIH webpage in a new tab. Log in, and then navigate ba
 ottrpal::include_slide("https://docs.google.com/presentation/d/1lSUfsg_oja-Iqq5pTFD1VOuR32GLUq2l-sCBYNO3OTg/edit?slide=id.g3e6e33dc82b_0_9#slide=id.g3e6e33dc82b_0_9")
 ```
 
-> Linking with RAS will allow Terra to automatically determine if you can access controlled datasets hosted in Terra based on your valid passport visas or your valid dbGaP applications via eRA Commons. Terra currently supports RAS authentication for AnVIL. 
 
 ::: {.notice}
 You are required to renew the link between your RAS account and your AnVIL profile every 30 days to ensure continued access to controlled data.
