@@ -4,17 +4,16 @@ ottrpal::set_knitr_image_path()
 knitr::opts_chunk$set(out.width = "100%")
 ```
 
-# Through dbGaP {#accessing-dbgap}
+# Linking Your NIH Account (#linking-nih-account)
 
-::: {.warning}
-This vignette is currently under construction!
-:::
 
 There are two main steps for accessing controlled data through dbGaP:
 
 1. Link your NIH account to your AnVIL (Terra) account. 
 
 1. Bring data into your workspace.
+
+This vignette covers step one.
 
 
 ::: {.notice}
@@ -24,14 +23,12 @@ _Genetics_
 
 _Programming skills_
 
-**Beginner**: some comfort with workflows and WDLs may be needed
+**Novice**: no programming skills needed
 :::
 
 ::: {.notice}
 **What will this cost?**
 Linking your AnVIL ID to your NIH credentials does not cost anything. 
-
-You may incur a cost if you use a WDL to bring data from dbGaP into your AnVIL workspace.
 
 :::
 
@@ -68,9 +65,6 @@ ottrpal::include_slide("https://docs.google.com/presentation/d/1lSUfsg_oja-Iqq5p
 You are required to renew the link between your RAS account and your AnVIL profile every 30 days to ensure continued access to controlled data.
 :::
 
-## Access data through an AnVIL workspace
-
-You may need to use a workflow to bring the data into your AnVIL workspace through Dockstore. You can find more information about this [here](https://anvilproject.org/learn/run-analyses-workflows/intro-to-dockstore).
 
 ## Additional Resources
 
